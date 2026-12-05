@@ -1,0 +1,10 @@
+{
+  "schema": "synth.project/v2",
+  "name": "community-kitchen-block",
+  "domain": "made_world",
+  "entity_iri": "https://qualia.poiesis.org/entities/community-kitchen-block",
+  "entry_source": "source/community-kitchen-block.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}
